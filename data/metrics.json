@@ -1,0 +1,64 @@
+{
+  "protocol": "5-fold StratifiedGroupKFold by RescuerID, seed 42",
+  "n": 14993,
+  "qwk": 0.32746584721962035,
+  "long_stay_auc": 0.747064056146246,
+  "long_stay_brier": 0.16966243051532676,
+  "long_stay_ece": 0.016407168101809293,
+  "long_stay_top10_precision": 0.6397598398932621,
+  "age_photo_baseline_auc": 0.615597784917207,
+  "policy_backtest_200_slots": {
+    "budget_slots": 200,
+    "model_wait_risk": {
+      "n": 200,
+      "long_stay_rate": 0.74,
+      "mean_realized_days": 97.385,
+      "total_realized_days": 19477.0,
+      "unique_rescuers": 176,
+      "mean_photoamt": 1.63,
+      "mean_age": 25.24
+    },
+    "fewest_photos": {
+      "n": 200,
+      "long_stay_rate": 0.645,
+      "mean_realized_days": 85.36,
+      "total_realized_days": 17072.0,
+      "unique_rescuers": 193,
+      "mean_photoamt": 0.0,
+      "mean_age": 12.72
+    },
+    "youngest_first": {
+      "n": 200,
+      "long_stay_rate": 0.195,
+      "mean_realized_days": 41.5,
+      "total_realized_days": 8300.0,
+      "unique_rescuers": 171,
+      "mean_photoamt": 4.005,
+      "mean_age": 0.185
+    },
+    "random_expected_long_stay": 0.2799306342960048,
+    "random_expected_days": 52.57406789835257
+  },
+  "calibration_curve": {
+    "mean_predicted": [
+      0.08749596846293645,
+      0.13415395832350616,
+      0.17235184408604473,
+      0.21679112944429138,
+      0.27380423950166843,
+      0.3516842951135992,
+      0.4549520748213362,
+      0.6002686683269286
+    ],
+    "fraction_positive": [
+      0.0672,
+      0.12540021344717184,
+      0.14354322305229456,
+      0.20437566702241194,
+      0.2700106723585913,
+      0.3335112059765208,
+      0.47065101387406616,
+      0.6248665955176094
+    ]
+  }
+}

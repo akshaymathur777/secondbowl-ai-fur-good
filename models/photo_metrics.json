@@ -1,0 +1,47 @@
+{
+  "protocol": "5-fold KFold on Pawpularity photos, seed 42; frozen MobileNetV3-Small backbone",
+  "n": 9912,
+  "rmse": 18.987248547772907,
+  "spearman": 0.3371459550257109,
+  "pairwise_acc_gap10": 0.663768115942029,
+  "mean_baseline_rmse": 20.59095133915306,
+  "folds": [
+    {
+      "fold": 1,
+      "rmse": 19.396842085934587,
+      "spearman": 0.3353483478147828,
+      "pairwise_acc_gap10": 0.6540319583797845,
+      "mean_baseline_rmse": 21.02464702964011
+    },
+    {
+      "fold": 2,
+      "rmse": 18.947637026352346,
+      "spearman": 0.34524624610324817,
+      "pairwise_acc_gap10": 0.6599338964377525,
+      "mean_baseline_rmse": 20.549347648792423
+    },
+    {
+      "fold": 3,
+      "rmse": 18.43615711861666,
+      "spearman": 0.3605834205182312,
+      "pairwise_acc_gap10": 0.6671527524608093,
+      "mean_baseline_rmse": 20.093157341806634
+    },
+    {
+      "fold": 4,
+      "rmse": 18.800327331939602,
+      "spearman": 0.3447830410459674,
+      "pairwise_acc_gap10": 0.6640566741237882,
+      "mean_baseline_rmse": 20.570566693662812
+    },
+    {
+      "fold": 5,
+      "rmse": 19.338465141240682,
+      "spearman": 0.3039512939701595,
+      "pairwise_acc_gap10": 0.6369518332135155,
+      "mean_baseline_rmse": 20.69710723069469
+    }
+  ],
+  "device": "cpu",
+  "backbone": "mobilenet_v3_small_frozen"
+}

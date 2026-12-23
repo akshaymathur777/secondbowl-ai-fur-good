@@ -1,0 +1,26 @@
+{
+  "protocol": "Leave-one-out gallery retrieval, top-8 same-species neighbours, seed 42",
+  "n_queries": 360,
+  "nearest_look": {
+    "n": 360,
+    "long_stay_rate": 0.49722222222222223,
+    "mean_realized_days": 73.39444444444445,
+    "mean_wait_risk": 0.5196186111111112,
+    "mean_similarity": 0.9296457319686777
+  },
+  "need_aware_twin": {
+    "n": 360,
+    "long_stay_rate": 0.7583333333333333,
+    "mean_realized_days": 100.12222222222222,
+    "mean_wait_risk": 0.7318572222222222,
+    "mean_similarity": 0.9169429376370168
+  },
+  "random_same_species": {
+    "n": 360,
+    "long_stay_rate": 0.4888888888888889,
+    "mean_realized_days": 74.04722222222222,
+    "mean_wait_risk": 0.47462638888888886,
+    "mean_similarity": 0.8446417451545117
+  },
+  "gallery_base_long_stay": 0.48333333333333334
+}
